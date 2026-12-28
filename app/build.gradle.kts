@@ -447,7 +447,7 @@ dependencies {
     androidTestUtil("androidx.test:orchestrator:1.6.1")
     androidTestImplementation("androidx.test:rules:1.7.0")
     androidTestImplementation("androidx.room:room-testing:2.8.5")
-    androidTestImplementation("io.mockk:mockk-android:1.14.11")
+    androidTestImplementation("io.mockk:mockk-android:1.14.13")
     androidTestImplementation("org.jetbrains.kotlinx:kotlinx-coroutines-test:1.11.0")
     androidTestImplementation("app.cash.turbine:turbine:1.2.1")
     androidTestImplementation("androidx.work:work-testing:2.9.0")
