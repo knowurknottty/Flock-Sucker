@@ -351,8 +351,8 @@ dependencies {
     implementation("androidx.lifecycle:lifecycle-runtime-compose:2.7.0")
     
     // Hilt
-    implementation("com.google.dagger:hilt-android:2.60.1")
-    ksp("com.google.dagger:hilt-android-compiler:2.60.1")
+    implementation("com.google.dagger:hilt-android:2.61")
+    ksp("com.google.dagger:hilt-android-compiler:2.61")
     implementation("androidx.hilt:hilt-navigation-compose:1.4.0")
     
     // Room with SQLCipher encryption
@@ -453,8 +453,8 @@ dependencies {
     androidTestImplementation("androidx.work:work-testing:2.9.0")
 
     // Hilt Testing
-    androidTestImplementation("com.google.dagger:hilt-android-testing:2.60.1")
-    kspAndroidTest("com.google.dagger:hilt-android-compiler:2.60.1")
+    androidTestImplementation("com.google.dagger:hilt-android-testing:2.61")
+    kspAndroidTest("com.google.dagger:hilt-android-compiler:2.61")
     
     // Debug implementations
     debugImplementation("androidx.compose.ui:ui-tooling")
